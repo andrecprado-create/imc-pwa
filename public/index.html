@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de IMC</title>
+  <meta name="description" content="Calculadora de IMC em PWA: SPA com API REST, funciona offline e pode ser instalada.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone-192.png">
+  <link rel="apple-touch-icon" href="icones/icone-192.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Calculadora de IMC</h1>
+    <span id="conexao" class="selo" role="status" aria-live="polite">online</span>
+    <button id="instalar" class="botao-secundario" hidden>Instalar app</button>
+  </header>
+
+  <nav class="abas" aria-label="Telas">
+    <a href="#/" data-rota="/">Calcular</a>
+    <a href="#/historico" data-rota="/historico">Histórico</a>
+    <a href="#/sobre" data-rota="/sobre">Como funciona</a>
+  </nav>
+
+  <!-- SPA: o conteúdo de cada tela é montado aqui pelo app.js, sem recarregar a página -->
+  <main id="tela" tabindex="-1"></main>
+
+  <footer class="rodape">Intelligent Web Development · Aula 01 · Modelos de distribuição: PWA</footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

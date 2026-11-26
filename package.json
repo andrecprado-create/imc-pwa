@@ -1,0 +1,12 @@
+{
+  "name": "imc-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Calculadora de IMC como PWA: SPA + API REST + service worker",
+  "scripts": {
+    "dev": "node servidor-local.mjs",
+    "test": "node --test testes/"
+  },
+  "engines": { "node": ">=22" }
+}
