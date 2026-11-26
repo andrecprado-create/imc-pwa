@@ -2,7 +2,7 @@
 [build]
   publish = "public"
   functions = "netlify/functions"
-  command = "node --test testes/"
+  command = "npm test"
 
 # O service worker precisa ser sempre revalidado para que novas versões do app sejam percebidas.
 [[headers]]
