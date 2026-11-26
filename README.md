@@ -4,6 +4,8 @@ Atividade **Modelos de distribuição** da disciplina Intelligent Web Developmen
 
 > Escolha uma das abordagens apresentadas, e implemente através de um framework web (ou nenhum) a sua escolha. Explique a abordagem.
 
+**App publicado:** <https://imc-pwa.netlify.app>. Abra no celular e use "Instalar app" ou "Adicionar à tela inicial".
+
 **Abordagem escolhida:** Progressive Web App (PWA), implementada **sem framework**: HTML, CSS e JavaScript puros, para deixar visível cada peça do modelo. O exemplo junta o desafio do IMC da mesma aula: o cálculo é feito por uma API no back-end.
 
 ## A abordagem: o que é uma PWA
